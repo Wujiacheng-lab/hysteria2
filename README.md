@@ -68,5 +68,5 @@ systemctl restart hysteria-server.service # 重启服务
 # 5、订阅链接
 此时节点已经搭建成功，这里假设VPS的IP为：123.123.123.123，密码为sdfasgsda，则hysteria2的链接为：
 ```
-hysteria2://sdfasgsda@123.123.123.123:443?insecure=1&sni=cn.bing.com&alpn=h3#想要取的节点名字
+hysteria2://sdfasgsda@123.123.123.123:14514?insecure=1&sni=cn.bing.com&alpn=h3#想要取的节点名字
 ``` 
